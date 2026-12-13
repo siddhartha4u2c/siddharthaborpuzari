@@ -48,6 +48,15 @@ export const profile = {
 
 export const experiences: Experience[] = [
   {
+    role: 'Data Science specialist',
+    company: 'LTM Ltd',
+    period: 'Dec 2026 – Present',
+    color: 'from-indigo-500 to-sky-500',
+    bullets: [
+      'Contributed as data scientist.',
+    ],
+  },
+  {
     role: 'IT Specialist',
     company: 'Volkswagen Group Technology Solutions India',
     period: 'Feb 2025 – Nov 2026',
