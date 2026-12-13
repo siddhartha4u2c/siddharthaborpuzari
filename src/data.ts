@@ -50,10 +50,10 @@ export const experiences: Experience[] = [
   {
     role: 'IT Specialist',
     company: 'Volkswagen Group Technology Solutions India',
-    period: 'Feb 2025 – Present',
+    period: 'Feb 2025 – Nov 2026',
     color: 'from-fuchsia-500 to-violet-500',
     bullets: [
-      'Functioning as an Azure Data Engineer within the PowerCo division, contributing to automotive manufacturing data initiatives.',
+      'Worked as an Azure Data Engineer within the PowerCo division, contributing to automotive manufacturing data initiatives.',
       'Designing, building and operating cloud-native data pipelines to support battery & manufacturing analytics use-cases.',
     ],
   },
